@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { AnimatePresence, motion } from "motion/react";
+import { motion } from "motion/react";
 import { Plus } from "lucide-react";
 import type { Faq } from "@/lib/faq";
 
@@ -37,21 +37,20 @@ export default function FaqAccordion({
                 </span>
               </button>
             </h3>
-            <AnimatePresence initial={false}>
-              {isOpen && (
-                <motion.div
-                  initial={{ height: 0, opacity: 0 }}
-                  animate={{ height: "auto", opacity: 1 }}
-                  exit={{ height: 0, opacity: 0 }}
-                  transition={{ duration: 0.26, ease: [0.22, 1, 0.36, 1] }}
-                  className="overflow-hidden"
-                >
-                  <p className="px-5 pb-6 text-[15px] leading-relaxed text-navy-600 sm:px-6">
-                    {f.a}
-                  </p>
-                </motion.div>
-              )}
-            </AnimatePresence>
+            {/* Cevap her zaman HTML'e basılır, sadece yüksekliği kapanır.
+                Koşullu render edilirse kapalı cevaplar sayfa kaynağında hiç
+                yer almaz; Google göremez ve SSS şeması sayfadaki içerikle
+                uyuşmaz. */}
+            <motion.div
+              initial={{ height: isOpen ? "auto" : 0, opacity: isOpen ? 1 : 0 }}
+              animate={{ height: isOpen ? "auto" : 0, opacity: isOpen ? 1 : 0 }}
+              transition={{ duration: 0.26, ease: [0.22, 1, 0.36, 1] }}
+              className="overflow-hidden"
+            >
+              <p className="px-5 pb-6 text-[15px] leading-relaxed text-navy-600 sm:px-6">
+                {f.a}
+              </p>
+            </motion.div>
           </div>
         );
       })}
