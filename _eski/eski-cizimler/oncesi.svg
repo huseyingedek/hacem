@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" preserveAspectRatio="xMidYMid slice"><defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#CFE4F5"/><stop offset="0.55" stop-color="#E8F1F8"/><stop offset="1" stop-color="#F6F1E8"/>
+</linearGradient>
+<linearGradient id="skyWarm" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#9FC5E3"/><stop offset="0.5" stop-color="#E3EDF5"/><stop offset="1" stop-color="#FCE8D2"/>
+</linearGradient>
+<linearGradient id="skyCool" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#B9D4EC"/><stop offset="1" stop-color="#EEF4F9"/>
+</linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#AFD2E8"/><stop offset="0.5" stop-color="#6FA3C6"/><stop offset="1" stop-color="#4E86AC"/>
+</linearGradient>
+<linearGradient id="glassWarm" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#FFE0A8"/><stop offset="1" stop-color="#F6B25C"/>
+</linearGradient>
+<linearGradient id="roofG" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#32465C"/><stop offset="1" stop-color="#1B2736"/>
+</linearGradient>
+<linearGradient id="wallG" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#FFFDF9"/><stop offset="1" stop-color="#E2DACE"/>
+</linearGradient>
+<linearGradient id="groundG" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#C9D6B8"/><stop offset="1" stop-color="#D8CDB9"/>
+</linearGradient>
+<linearGradient id="orangeG" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#FF8A3D"/><stop offset="1" stop-color="#F15A22"/>
+</linearGradient>
+<linearGradient id="navyG" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#17304B"/><stop offset="1" stop-color="#0C1A2B"/>
+</linearGradient>
+<radialGradient id="sunG" cx="0.5" cy="0.5" r="0.5">
+  <stop offset="0" stop-color="#FFF3D0" stop-opacity="0.95"/><stop offset="1" stop-color="#FFF3D0" stop-opacity="0"/>
+</radialGradient>
+
+</defs><rect width="1200" height="750" fill="#C9C0B0"/><polygon points="0,750 330,510 790,510 1200,750" fill="#9D8F79"/><polygon points="0,0 330,190 790,190 1200,0" fill="#C4BBAB"/><polygon points="0,0 330,190 330,510 0,750" fill="#BBB2A2"/><polygon points="1200,0 790,190 790,510 1200,750" fill="#BBB2A2" opacity="0.75"/><rect x="330" y="190" width="460" height="320" fill="#C9C0B0"/><rect x="330" y="501" width="460" height="9" fill="#FFFFFF" opacity="0.8"/><polygon points="0,750 330,510 330,501 0,728" fill="#FFFFFF" opacity="0.75"/><polygon points="1200,750 790,510 790,501 1200,728" fill="#FFFFFF" opacity="0.6"/><path d="M133.33333333333331 750 L381.1111111111111 510" stroke="#A98257" stroke-width="1.6" opacity="0.45"/><path d="M266.66666666666663 750 L432.22222222222223 510" stroke="#A98257" stroke-width="1.6" opacity="0.45"/><path d="M400.0 750 L483.3333333333333 510" stroke="#A98257" stroke-width="1.6" opacity="0.45"/><path d="M533.3333333333333 750 L534.4444444444445 510" stroke="#A98257" stroke-width="1.6" opacity="0.45"/><path d="M666.6666666666667 750 L585.5555555555555 510" stroke="#A98257" stroke-width="1.6" opacity="0.45"/><path d="M800.0 750 L636.6666666666666 510" stroke="#A98257" stroke-width="1.6" opacity="0.45"/><path d="M933.3333333333334 750 L687.7777777777778 510" stroke="#A98257" stroke-width="1.6" opacity="0.45"/><path d="M1066.6666666666665 750 L738.8888888888889 510" stroke="#A98257" stroke-width="1.6" opacity="0.45"/><path d="M420 230 l18 34 l-12 20 l22 36 l-10 26" stroke="#8F8471" stroke-width="3.5" fill="none" opacity="0.85"/><path d="M610 250 l18 34 l-12 20 l22 36 l-10 26" stroke="#8F8471" stroke-width="3.5" fill="none" opacity="0.85"/><path d="M700 330 l18 34 l-12 20 l22 36 l-10 26" stroke="#8F8471" stroke-width="3.5" fill="none" opacity="0.85"/><path d="M370 220 q60 50 20 110 q-40 60 30 120" stroke="#8F8471" stroke-width="4" fill="none" opacity="0.7"/><ellipse cx="660" cy="250" rx="70" ry="44" fill="#A99C86" opacity="0.6"/><ellipse cx="630" cy="234" rx="40" ry="26" fill="#978A75" opacity="0.5"/><rect x="477" y="277" width="136" height="156" rx="4" fill="#FFFFFF"/><rect x="480" y="280" width="130" height="150" rx="2" fill="url(#glass)"/><path d="M480 430 L551.5 280 L610 280 L519.0 430 Z" fill="#FFFFFF" opacity="0.18"/><rect x="543.5" y="280" width="3" height="150" fill="#FFFFFF" opacity="0.9"/><rect x="480" y="353.5" width="130" height="3" fill="#FFFFFF" opacity="0.9"/><rect x="480" y="280" width="130" height="150" fill="#6E6454" opacity="0.25"/><rect x="120" y="470" width="150" height="20" rx="4" fill="#8A7E6B" opacity="0.7"/><ellipse cx="600" cy="690" rx="300" ry="36" fill="#6E6454" opacity="0.18"/></svg>

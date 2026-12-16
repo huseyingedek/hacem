@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" preserveAspectRatio="xMidYMid slice"><defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#CFE4F5"/><stop offset="0.55" stop-color="#E8F1F8"/><stop offset="1" stop-color="#F6F1E8"/>
+</linearGradient>
+<linearGradient id="skyWarm" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#9FC5E3"/><stop offset="0.5" stop-color="#E3EDF5"/><stop offset="1" stop-color="#FCE8D2"/>
+</linearGradient>
+<linearGradient id="skyCool" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#B9D4EC"/><stop offset="1" stop-color="#EEF4F9"/>
+</linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#AFD2E8"/><stop offset="0.5" stop-color="#6FA3C6"/><stop offset="1" stop-color="#4E86AC"/>
+</linearGradient>
+<linearGradient id="glassWarm" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#FFE0A8"/><stop offset="1" stop-color="#F6B25C"/>
+</linearGradient>
+<linearGradient id="roofG" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#32465C"/><stop offset="1" stop-color="#1B2736"/>
+</linearGradient>
+<linearGradient id="wallG" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#FFFDF9"/><stop offset="1" stop-color="#E2DACE"/>
+</linearGradient>
+<linearGradient id="groundG" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#C9D6B8"/><stop offset="1" stop-color="#D8CDB9"/>
+</linearGradient>
+<linearGradient id="orangeG" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#FF8A3D"/><stop offset="1" stop-color="#F15A22"/>
+</linearGradient>
+<linearGradient id="navyG" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#17304B"/><stop offset="1" stop-color="#0C1A2B"/>
+</linearGradient>
+<radialGradient id="sunG" cx="0.5" cy="0.5" r="0.5">
+  <stop offset="0" stop-color="#FFF3D0" stop-opacity="0.95"/><stop offset="1" stop-color="#FFF3D0" stop-opacity="0"/>
+</radialGradient>
+
+</defs><rect width="800" height="600" fill="url(#skyCool)"/><circle cx="640" cy="80" r="83.2" fill="url(#sunG)"/><circle cx="640" cy="80" r="32" fill="#FFF6DD" opacity="0.9"/><g opacity="0.45" transform="translate(180,92) scale(0.9)" fill="#FFFFFF"><ellipse cx="0" cy="0" rx="46" ry="17"/><ellipse cx="-30" cy="5" rx="30" ry="13"/><ellipse cx="28" cy="6" rx="26" ry="12"/><ellipse cx="-4" cy="-11" rx="26" ry="15"/></g><rect y="500" width="800" height="100" fill="#D6CEC0"/><rect x="110" y="330" width="560" height="210" fill="#E7E1D6"/><path d="M90 336 L390 196 L740 300 L712 336 Z" fill="#43586E"/><path d="M127.5 318.5 L715.5 331.5" stroke="#D6DDE4" stroke-width="3" opacity="0.5"/><path d="M165.0 301.0 L719.0 327.0" stroke="#D6DDE4" stroke-width="3" opacity="0.5"/><path d="M202.5 283.5 L722.5 322.5" stroke="#D6DDE4" stroke-width="3" opacity="0.5"/><path d="M240.0 266.0 L726.0 318.0" stroke="#D6DDE4" stroke-width="3" opacity="0.5"/><path d="M277.5 248.5 L729.5 313.5" stroke="#D6DDE4" stroke-width="3" opacity="0.5"/><path d="M315.0 231.0 L733.0 309.0" stroke="#D6DDE4" stroke-width="3" opacity="0.5"/><path d="M352.5 213.5 L736.5 304.5" stroke="#D6DDE4" stroke-width="3" opacity="0.5"/><g stroke="#F15A22" stroke-width="7" stroke-linecap="round" opacity="0.95"><path d="M170 336 L240 232"/><path d="M288 336 L358 232"/><path d="M406 336 L476 232"/><path d="M524 336 L594 232"/><path d="M642 336 L712 232"/><path d="M150 300 L690 300" stroke-width="6"/></g><path d="M390 196 L740 300" stroke="#E9E3D8" stroke-width="9" stroke-linecap="round"/></svg>

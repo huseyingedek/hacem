@@ -1,0 +1,10 @@
+Bu klasördeki görseller özel çizilmiş vektör illüstrasyonlardır.
+
+Gerçek fotoğraflarla değiştirmek için:
+  1. Fotoğrafı aynı dosya adıyla buraya kaydedin (örn. model-75.jpg)
+  2. src/lib/images.ts dosyasında uzantıyı .svg -> .jpg olarak değiştirin
+
+Hangi dosyanın ne göstermesi gerektiği, ölçüler ve arama terimleri için
+proje kökündeki GORSEL-REHBERI.md dosyasına bakın.
+
+harita.svg ve logo.svg vektör kalmalıdır, fotoğrafla değiştirmeyin.

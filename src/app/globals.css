@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter Variable", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", var(--font-sans);
+
+  --color-navy-50: #f3f6fa;
+  --color-navy-100: #e4ebf3;
+  --color-navy-200: #c6d4e4;
+  --color-navy-300: #9bb2cd;
+  --color-navy-400: #6887ad;
+  --color-navy-500: #466a93;
+  --color-navy-600: #345278;
+  --color-navy-700: #2a4160;
+  --color-navy-800: #16304d;
+  --color-navy-900: #0c1a2b;
+  --color-navy-950: #060f1a;
+
+  --color-brand-50: #eef7ff;
+  --color-brand-100: #d8ecff;
+  --color-brand-200: #b2dbff;
+  --color-brand-300: #7cc4fb;
+  --color-brand-400: #3ea8f2;
+  --color-brand-500: #1189e0;
+  --color-brand-600: #066dbd;
+  --color-brand-700: #075796;
+  --color-brand-800: #0b487b;
+
+  --color-sand-50: #f7fafc;
+  --color-sand-100: #eef3f8;
+  --color-sand-200: #dde6ef;
+
+  --animate-marquee: marquee 32s linear infinite;
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-pulse-ring: pulseRing 2.4s ease-out infinite;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+@keyframes pulseRing {
+  0% { transform: scale(0.75); opacity: 0.8; }
+  80%, 100% { transform: scale(1.9); opacity: 0; }
+}
+
+:root {
+  --header-h: 72px;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-navy-900);
+  font-family: var(--font-sans);
+  font-feature-settings: "cv02", "cv03", "cv04";
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: var(--font-heading);
+  letter-spacing: -0.02em;
+}
+
+::selection { background: var(--color-brand-500); color: #fff; }
+
+.container-x { width: 100%; max-width: 80rem; margin-inline: auto; padding-inline: 1rem; }
+@media (min-width: 640px) { .container-x { padding-inline: 1.5rem; } }
+@media (min-width: 1024px) { .container-x { padding-inline: 2rem; } }
+
+.prose-tr p { margin-bottom: 1rem; line-height: 1.85; }
+.prose-tr p:last-child { margin-bottom: 0; }
+
+.grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(255,255,255,0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255,255,255,0.055) 1px, transparent 1px);
+  background-size: 54px 54px;
+}
+
+.noise-top {
+  mask-image: linear-gradient(to bottom, #000 0%, transparent 85%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Yazdırma */
+@media print {
+  header, footer, .no-print { display: none !important; }
+}
