@@ -5,3 +5,6 @@ out/
 .DS_Store
 *.tsbuildinfo
 next-env.d.ts
+
+# Kaldırılan eski dosyalar (derlemeye ve depoya girmesin)
+_eski/
