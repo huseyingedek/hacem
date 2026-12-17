@@ -16,13 +16,13 @@ const svc = getService("prefabrik-evler")!;
 export const metadata = pageMeta({
   title: "Prefabrik Ev Modelleri ve Planları",
   description:
-    "50 m²'den 180 m²'ye tek katlı ve dubleks prefabrik ev modelleri: yayla evi, bağ evi, kalıcı konut. Dört ilde anahtar teslim kurulum.",
+    "50 m²'den 105 m²'ye tek katlı prefabrik ev modelleri: yayla evi, bağ evi ve kalıcı konut. Dört ilde anahtar teslim kurulum.",
   path: "/prefabrik-evler",
   keywords: [
     "prefabrik ev modelleri",
     "prefabrik ev fiyatları",
     "tek katlı prefabrik ev",
-    "dubleks prefabrik ev",
+    "yayla evi prefabrik",
     "yayla evi",
     "bağ evi",
   ],
@@ -41,7 +41,7 @@ export default function PrefabrikPage() {
       <PageHero
         eyebrow="Yayla, bağ ve müstakil arsa çözümleri"
         title="Prefabrik ev modellerimiz"
-        desc="50 m² kompakt bağ evinden 180 m² dubleks villaya kadar; her modeli arsanızın iklimine ve kullanım amacınıza göre uyarlıyoruz."
+        desc="50 m² kompakt bağ evinden 105 m² aile evine kadar tek katlı modeller; her birini arsanızın iklimine ve kullanım amacınıza göre uyarlıyoruz."
         crumbs={[{ label: "Prefabrik Evler" }]}
         image={images.model["105-m2-3-1-aile-evi"]}
         imageAlt="Anahtar teslim prefabrik aile evi"

@@ -38,7 +38,7 @@ Node.js 20+ gereklidir.
 | `/hizmetlerimiz/boya-badana` | Boya badana |
 | `/hizmetlerimiz/tadilat-anahtar-teslim` | Anahtar teslim tadilat |
 | `/prefabrik-evler` | Model vitrini (filtreli) |
-| `/prefabrik-evler/[model]` | 6 model detay sayfası |
+| `/prefabrik-evler/[model]` | 4 model detay sayfası |
 | `/hizmet-bolgeleri` | Bölgeler |
 | `/hizmet-bolgeleri/[sehir]` | Adana / Mersin / Niğde / Aksaray |
 | `/hakkimizda` | Hakkımızda |

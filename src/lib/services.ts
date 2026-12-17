@@ -22,10 +22,10 @@ export const services: Service[] = [
     slug: "prefabrik-evler",
     title: "Prefabrik Ev Yapımı ve Kurulumu",
     short:
-      "Tek katlı ve dubleks, depreme dayanıklı, yüksek yalıtımlı anahtar teslim prefabrik konut, yayla ve bağ evleri.",
+      "Depreme dayanıklı, yüksek yalıtımlı, anahtar teslim tek katlı prefabrik konut, yayla ve bağ evleri.",
     metaTitle: "Prefabrik Ev Yapımı ve Kurulumu – Adana, Mersin",
     metaDescription:
-      "Adana, Mersin, Niğde ve Aksaray'da anahtar teslim prefabrik ev yapımı ve kurulumu. Tek katlı ve dubleks modeller, ücretsiz yerinde keşif.",
+      "Adana, Mersin, Niğde ve Aksaray'da anahtar teslim prefabrik ev yapımı ve kurulumu. 50-105 m² tek katlı modeller, ücretsiz yerinde keşif.",
     keywords: [
       "prefabrik ev adana",
       "prefabrik ev mersin",
@@ -45,7 +45,7 @@ export const services: Service[] = [
       "Deprem yönetmeliğine uygun hafif yapı tekniği",
       "Taşyünü / EPS ile yaz-kış ısı yalıtımı",
       "10-25 gün arasında montaj ve teslim",
-      "Tek katlı, dubleks ve çatı katlı seçenekler",
+      "50-105 m² arası tek katlı model seçenekleri",
       "Elektrik, su, ısıtma tesisatı dahil anahtar teslim",
     ],
     sections: [
@@ -73,7 +73,7 @@ export const services: Service[] = [
     faqs: [
       {
         q: "Prefabrik ev kaç günde biter?",
-        a: "Temel hazır olduktan sonra 75 m² tek katlı bir model ortalama 10-12 günde, 105 m² model 14-16 günde, 140 m² dubleks ise 20-25 günde anahtar teslim tamamlanır. Temel betonunun priz alması için bu sürelere ayrıca 7-10 gün eklenir.",
+        a: "Temel hazır olduktan sonra 50 m² bir bağ evi ortalama 7-10 günde, 75 m² model 10-12 günde, 105 m² model 14-16 günde anahtar teslim tamamlanır. Temel betonunun priz alması için bu sürelere ayrıca 7-10 gün eklenir.",
       },
       {
         q: "Prefabrik ev için ruhsat gerekir mi?",

@@ -139,7 +139,11 @@ export default async function ServiceDetail({
                     </ul>
                     <div className="mt-6 flex flex-wrap gap-2 border-t border-navy-200/60 pt-5">
                       {regions.map((r) => (
-                        <Link key={r.slug} href={`/hizmet-bolgeleri/${r.slug}`}>
+                        <Link
+                          key={r.slug}
+                          href={`/hizmet-bolgeleri/${r.slug}`}
+                          className="inline-flex min-h-11 items-center"
+                        >
                           <Badge tone="navy">{r.city}</Badge>
                         </Link>
                       ))}

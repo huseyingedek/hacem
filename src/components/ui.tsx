@@ -60,10 +60,10 @@ export function Breadcrumbs({
   items: { label: string; href?: string }[];
 }) {
   return (
-    <nav aria-label="Sayfa yolu" className="text-[13px]">
-      <ol className="flex flex-wrap items-center gap-1 text-navy-300">
+    <nav aria-label="Sayfa yolu" className="text-[13.5px]">
+      <ol className="flex flex-wrap items-center gap-x-1 gap-y-0.5 text-navy-300">
         <li>
-          <Link href="/" className="transition hover:text-white">
+          <Link href="/" className="-my-1 inline-block py-1.5 transition hover:text-white">
             Ana Sayfa
           </Link>
         </li>
@@ -71,7 +71,7 @@ export function Breadcrumbs({
           <li key={it.label} className="flex items-center gap-1">
             <ChevronRight className="h-3.5 w-3.5 opacity-60" aria-hidden />
             {it.href ? (
-              <Link href={it.href} className="transition hover:text-white">
+              <Link href={it.href} className="-my-1 inline-block py-1.5 transition hover:text-white">
                 {it.label}
               </Link>
             ) : (

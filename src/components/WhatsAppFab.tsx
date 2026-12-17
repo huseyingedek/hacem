@@ -19,7 +19,7 @@ export default function WhatsAppFab() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="WhatsApp ile iletişime geç"
-      className={`no-print fixed bottom-[86px] right-4 z-50 grid h-14 w-14 place-items-center rounded-full bg-emerald-600 text-white shadow-xl shadow-emerald-700/30 transition-all duration-300 md:bottom-7 md:right-7 ${
+      className={`no-print fixed bottom-[86px] right-4 z-50 hidden h-14 w-14 place-items-center md:grid rounded-full bg-emerald-600 text-white shadow-xl shadow-emerald-700/30 transition-all duration-300 md:bottom-7 md:right-7 ${
         show ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-4 opacity-0"
       }`}
     >

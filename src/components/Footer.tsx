@@ -41,12 +41,12 @@ export default function Footer() {
 
           <div className="lg:col-span-3">
             <h2 className="font-heading text-[15px] font-bold text-white">Hizmetlerimiz</h2>
-            <ul className="mt-4 space-y-2.5 text-[14px]">
+            <ul className="mt-4 space-y-1.5 text-[14px] sm:space-y-2.5">
               {services.map((s) => (
                 <li key={s.slug}>
                   <Link
                     href={`/hizmetlerimiz/${s.slug}`}
-                    className="transition hover:text-brand-400"
+                    className="-my-1 inline-block py-1.5 transition hover:text-brand-400"
                   >
                     {s.title}
                   </Link>
@@ -57,12 +57,12 @@ export default function Footer() {
 
           <div className="lg:col-span-2">
             <h2 className="font-heading text-[15px] font-bold text-white">Bölgeler</h2>
-            <ul className="mt-4 space-y-2.5 text-[14px]">
+            <ul className="mt-4 space-y-1.5 text-[14px] sm:space-y-2.5">
               {regions.map((r) => (
                 <li key={r.slug}>
                   <Link
                     href={`/hizmet-bolgeleri/${r.slug}`}
-                    className="transition hover:text-brand-400"
+                    className="-my-1 inline-block py-1.5 transition hover:text-brand-400"
                   >
                     {r.city}
                   </Link>
@@ -70,11 +70,11 @@ export default function Footer() {
               ))}
             </ul>
             <h2 className="mt-7 font-heading text-[15px] font-bold text-white">Kurumsal</h2>
-            <ul className="mt-4 space-y-2.5 text-[14px]">
-              <li><Link href="/hakkimizda" className="transition hover:text-brand-400">Hakkımızda</Link></li>
-              <li><Link href="/sss" className="transition hover:text-brand-400">Sık Sorulan Sorular</Link></li>
-              <li><Link href="/iletisim" className="transition hover:text-brand-400">İletişim</Link></li>
-              <li><Link href="/gizlilik-politikasi" className="transition hover:text-brand-400">Gizlilik & KVKK</Link></li>
+            <ul className="mt-4 space-y-1.5 text-[14px] sm:space-y-2.5">
+              <li><Link href="/hakkimizda" className="-my-1 inline-block py-1.5 transition hover:text-brand-400">Hakkımızda</Link></li>
+              <li><Link href="/sss" className="-my-1 inline-block py-1.5 transition hover:text-brand-400">Sık Sorulan Sorular</Link></li>
+              <li><Link href="/iletisim" className="-my-1 inline-block py-1.5 transition hover:text-brand-400">İletişim</Link></li>
+              <li><Link href="/gizlilik-politikasi" className="-my-1 inline-block py-1.5 transition hover:text-brand-400">Gizlilik & KVKK</Link></li>
             </ul>
           </div>
 
@@ -91,7 +91,7 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-3">
                 <Mail className="mt-0.5 h-4 w-4 shrink-0 text-brand-400" aria-hidden />
-                <a href={`mailto:${site.email}`} className="transition hover:text-brand-400">
+                <a href={`mailto:${site.email}`} className="-my-1 inline-block py-1.5 transition hover:text-brand-400">
                   {site.email}
                 </a>
               </li>

@@ -238,7 +238,7 @@ export const regions: Region[] = [
     highlights: [
       {
         title: "Bağ evi ve prefabrik konut",
-        text: "Ortaköy, Güzelyurt ve merkez çevresindeki arsalarda yüksek yalıtımlı tek katlı ve dubleks prefabrik ev projeleri; veranda ve teras çözümleriyle birlikte.",
+        text: "Ortaköy, Güzelyurt ve merkez çevresindeki arsalarda yüksek yalıtımlı tek katlı prefabrik ev projeleri; veranda ve teras çözümleriyle birlikte.",
       },
       {
         title: "Apartman çatı aktarma",
@@ -255,7 +255,7 @@ export const regions: Region[] = [
       "alcipan-asma-tavan",
       "tadilat-anahtar-teslim",
     ],
-    exampleWork: "Ortaköy'de 140 m² 4+1 dubleks prefabrik villa — anahtar teslim",
+    exampleWork: "Ortaköy'de 90 m² 2+1 verandalı prefabrik ev — anahtar teslim",
     faqs: [
       {
         q: "Aksaray'da arsama prefabrik ev yapabilir miyim?",

@@ -48,8 +48,6 @@ Hepsi **1200×840 (10:7)**, model vitrininde ve model detay sayfasında kullanı
 | `model-75.jpg` | 75 m² 2+1 Yayla Evi | Verandalı tek katlı ev, yeşillik içinde | `small house with porch` · `cabin veranda` |
 | `model-90.jpg` | 90 m² 2+1 Geniş Veranda | Geniş camlı, terası öne çıkan tek katlı ev | `modern bungalow large windows` · `house terrace view` |
 | `model-105.jpg` | 105 m² 3+1 Aile Evi | Daha geniş tek katlı aile evi, düzgün bahçe | `single storey family house` · `bungalow exterior` |
-| `model-140.jpg` | 140 m² 4+1 Dubleks | İki katlı modern villa | `two story modern house` · `modern villa exterior` |
-| `model-180.jpg` | 180 m² 5+1 Dubleks | Büyük iki katlı villa, teraslı | `large modern villa` · `two story house terrace` |
 
 > Altı fotoğrafın **birbirine yakın tarzda** olması önemli (hepsi gündüz, hepsi benzer
 > açı). Karışık tarzda fotoğraflar sayfayı dağınık gösterir.
@@ -95,7 +93,7 @@ kaydırma efekti anlamsız görünür ve müşteri fark eder. Gerçek bir önces
 Hepsini birden bulmak zorunda değilsiniz. Öncelik sırası:
 
 1. **`hero-ana`** — siteye giren ilk olarak bunu görüyor
-2. **6 model fotoğrafı** — satışa en çok etki eden sayfa
+2. **4 model fotoğrafı** — satışa en çok etki eden sayfa
 3. **8 hizmet fotoğrafı**
 4. `hakkimizda`, `oncesi` / `sonrasi`
 

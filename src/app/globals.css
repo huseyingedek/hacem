@@ -73,6 +73,14 @@ h1, h2, h3, h4, .font-heading {
 
 ::selection { background: var(--color-brand-500); color: #fff; }
 
+/* Yandan gelen giriş animasyonları (Reveal dir="left"/"right") öğeyi geçici
+   olarak ekranın dışına taşıyor ve telefonda sayfa yana kayıyordu.
+   overflow-x: clip bunu keser; `hidden`in aksine sticky başlığı bozmaz. */
+html,
+body {
+  overflow-x: clip;
+}
+
 .container-x { width: 100%; max-width: 80rem; margin-inline: auto; padding-inline: 1rem; }
 @media (min-width: 640px) { .container-x { padding-inline: 1.5rem; } }
 @media (min-width: 1024px) { .container-x { padding-inline: 2rem; } }

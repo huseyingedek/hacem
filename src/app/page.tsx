@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, CheckCircle2, Phone, MessageCircle, Pointer, Sparkles } from "lucide-react";
+import { ArrowRight, CheckCircle2, Check, Phone, MessageCircle, Pointer, Sparkles } from "lucide-react";
 import Hero from "@/components/Hero";
 import Reveal, { Stagger, Item } from "@/components/Reveal";
 import { SectionTitle } from "@/components/ui";
@@ -129,13 +129,88 @@ export default function Home() {
             </div>
           </Reveal>
 
-          <Stagger className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {models.slice(0, 6).map((m, i) => (
+          <Stagger className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {models.map((m, i) => (
               <Item key={m.slug}>
                 <ModelCard m={m} index={i} />
               </Item>
             ))}
           </Stagger>
+        </div>
+      </section>
+
+      {/* ÇATI TAMİRATI — öne çıkan hizmet */}
+      <section className="bg-white py-20 sm:py-24">
+        <div className="container-x">
+          <Reveal>
+            <div className="overflow-hidden rounded-3xl border border-navy-100 bg-navy-900">
+              <div className="grid lg:grid-cols-2">
+                <div className="relative order-1 h-56 sm:h-72 lg:order-2 lg:h-auto lg:min-h-[420px]">
+                  <Image
+                    src={images.hizmet["cati-ve-cati-tamirati"]}
+                    alt="Çatı aktarma ve kiremit değişimi yapan usta ekip"
+                    fill
+                    sizes="(max-width:1024px) 100vw, 50vw"
+                    className="object-cover"
+                  />
+                  <div
+                    className="absolute inset-0 bg-linear-to-t from-navy-900 via-navy-900/20 to-transparent lg:bg-linear-to-r lg:from-navy-900 lg:via-navy-900/25 lg:to-transparent"
+                    aria-hidden
+                  />
+                </div>
+
+                <div className="order-2 p-7 sm:p-10 lg:order-1 lg:p-12">
+                  <p className="text-[11.5px] font-bold uppercase tracking-[0.2em] text-brand-400">
+                    En çok yaptığımız iş
+                  </p>
+                  <h2 className="mt-3 font-heading text-[26px] font-extrabold leading-tight text-white sm:text-[32px]">
+                    Çatı yapımı ve çatı tamiratı
+                  </h2>
+                  <p className="mt-4 max-w-[46ch] text-[15px] leading-relaxed text-navy-200">
+                    Akıtan çatıyı tek seferde çözüyoruz. Keşifte sorunun kaynağını
+                    gösteriyor, yapılacak işi ve süresini net söylüyoruz. Küçük
+                    tamirattan komple çatı aktarmaya kadar her ölçekte iş alıyoruz.
+                  </p>
+
+                  <ul className="mt-7 grid gap-x-6 gap-y-3 sm:grid-cols-2">
+                    {[
+                      "Çatı aktarma ve yenileme",
+                      "Kiremit ve şıngıl değişimi",
+                      "Çatı akıntısı tamiri",
+                      "Dere, oluk ve iniş borusu yenileme",
+                      "Çatı altı ısı yalıtımı",
+                      "Baca dibi ve mahya onarımı",
+                    ].map((t) => (
+                      <li key={t} className="flex items-start gap-2.5">
+                        <Check
+                          className="mt-0.5 h-4 w-4 shrink-0 text-brand-400"
+                          aria-hidden
+                        />
+                        <span className="text-[14.5px] leading-snug text-white">{t}</span>
+                      </li>
+                    ))}
+                  </ul>
+
+                  <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+                    <a
+                      href={`tel:${site.phones[0].tel}`}
+                      className="inline-flex items-center justify-center gap-2.5 rounded-xl bg-brand-500 px-6 py-3.5 text-[15px] font-bold text-white transition hover:bg-brand-600"
+                    >
+                      <Phone className="h-4.5 w-4.5" aria-hidden />
+                      Çatı için ara
+                    </a>
+                    <Link
+                      href="/hizmetlerimiz/cati-ve-cati-tamirati"
+                      className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/25 px-6 py-3.5 text-[15px] font-bold text-white transition hover:border-white/50 hover:bg-white/10"
+                    >
+                      Çatı hizmetlerimiz
+                      <ArrowRight className="h-4 w-4" aria-hidden />
+                    </Link>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </Reveal>
         </div>
       </section>
 

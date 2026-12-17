@@ -9,7 +9,7 @@ import { images } from "@/lib/images";
 
 const facts = [
   { k: "Hizmet bölgesi", v: "Adana · Mersin · Niğde · Aksaray" },
-  { k: "Prefabrik model", v: "50 – 180 m² arası 6 tip" },
+  { k: "Prefabrik model", v: "50 – 105 m² arası 4 tip" },
   { k: "Keşif ve teklif", v: "Ücretsiz, bağlayıcılığı yok" },
   { k: "Çalışma şekli", v: "Tek ekip, tek muhatap" },
 ];
@@ -112,7 +112,7 @@ export default function Hero() {
                   i === facts.length - 1 ? "lg:pr-0" : ""
                 } ${i % 2 === 1 ? "sm:border-l sm:border-white/10 sm:pl-6 lg:border-l lg:pl-7" : ""}`}
               >
-                <dt className="text-[11px] font-bold uppercase tracking-[0.16em] text-brand-400">
+                <dt className="text-[11.5px] font-bold uppercase tracking-[0.14em] text-brand-400">
                   {f.k}
                 </dt>
                 <dd className="mt-1.5 text-[14.5px] font-semibold leading-snug text-white">

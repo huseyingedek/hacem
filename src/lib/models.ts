@@ -5,7 +5,7 @@ export type HouseModel = {
   name: string;
   area: number;
   rooms: string;
-  type: "tek-katli" | "dubleks";
+  type: "tek-katli";
   typeLabel: string;
   duration: string;
   image: string;
@@ -144,75 +144,6 @@ export const models: HouseModel[] = [
       "Ebeveyn banyolu seçenek",
     ],
     suitableFor: ["Kalıcı ikamet", "Kalabalık aileler", "Soğuk iklim bölgeleri"],
-  },
-  {
-    slug: "140-m2-4-1-dubleks-villa",
-    name: "4+1 Dubleks Villa",
-    area: 140,
-    rooms: "4+1",
-    type: "dubleks",
-    typeLabel: "Dubleks",
-    duration: "20-25 gün",
-    image: images.model["140-m2-4-1-dubleks-villa"],
-    badge: "Lüks Seri",
-    summary:
-      "Dış cephe mantolamalı, asma tavan dekorasyonlu, teraslı iki katlı prefabrik villa.",
-    description:
-      "Müstakil lüks yaşam arayanlar için iki katlı villa modeli. Alt katta salon, mutfak, misafir WC ve bir oda; üst katta üç yatak odası, banyo ve teras yer alır. Betonarme villa görünümünü ve konforunu, prefabrik sistemin hızı ve maliyet öngörülebilirliğiyle birleştirir. Dış cephede mantolama ve dekoratif kaplama, iç mekânda gizli ışıklı asma tavan standart olarak sunulur.",
-    plan: [
-      { name: "Salon (zemin)", size: "34 m²" },
-      { name: "Mutfak (zemin)", size: "14 m²" },
-      { name: "Oda / Çalışma (zemin)", size: "12 m²" },
-      { name: "Misafir WC (zemin)", size: "3 m²" },
-      { name: "Ebeveyn Odası (üst)", size: "18 m²" },
-      { name: "Yatak Odası 2 (üst)", size: "13 m²" },
-      { name: "Yatak Odası 3 (üst)", size: "12 m²" },
-      { name: "Banyo (üst)", size: "7 m²" },
-      { name: "Teras + Merdiven", size: "27 m²" },
-    ],
-    features: [
-      "Dış cephe mantolama ve dekoratif kaplama",
-      "Gizli LED aydınlatmalı asma tavan",
-      "İç merdiven ve üst kat terası",
-      "Ebeveyn banyolu üst kat düzeni",
-      "Yerden ısıtma altyapısı seçeneği",
-      "Anahtar teslim: mutfak, banyo, boya dahil",
-    ],
-    suitableFor: ["Müstakil lüks yaşam", "Şehir çevresi arsalar", "Geniş aileler"],
-  },
-  {
-    slug: "180-m2-5-1-dubleks",
-    name: "5+1 Dubleks Geniş Villa",
-    area: 180,
-    rooms: "5+1",
-    type: "dubleks",
-    typeLabel: "Dubleks",
-    duration: "28-35 gün",
-    image: images.model["180-m2-5-1-dubleks"],
-    badge: "Geniş Aile",
-    summary:
-      "İki ebeveyn banyosu, geniş teras ve ayrı misafir bölümüyle büyük aileler için üst seri.",
-    description:
-      "Birden fazla kuşağın birlikte yaşadığı ya da sık misafir ağırlayan aileler için planlanmış en geniş modelimiz. Zemin katta ayrı bir yatak odası ve banyo, üst katta dört oda ile aile üyelerine bağımsız alanlar tanımlanır. Geniş salon ve iki ayrı terasla açık-kapalı yaşam dengelenir. Dış cephede mantolama, iç mekânda tam kapsamlı dekorasyon standart olarak dahildir.",
-    plan: [
-      { name: "Salon (zemin)", size: "42 m²" },
-      { name: "Mutfak + Kiler (zemin)", size: "18 m²" },
-      { name: "Misafir Odası (zemin)", size: "14 m²" },
-      { name: "Banyo (zemin)", size: "6 m²" },
-      { name: "Ebeveyn Suiti (üst)", size: "24 m²" },
-      { name: "Yatak Odası 2-3-4 (üst)", size: "38 m²" },
-      { name: "Banyo (üst)", size: "8 m²" },
-      { name: "Teraslar + Hol", size: "30 m²" },
-    ],
-    features: [
-      "Zemin katta bağımsız misafir odası ve banyo",
-      "Ebeveyn suiti ve ikinci banyo",
-      "İki ayrı teras",
-      "Dış cephe mantolama dahil",
-      "Tam kapsamlı iç dekorasyon",
-      "Yerden ısıtma ve klima altyapısı",
-    ],
-    suitableFor: ["Geniş ve çok kuşaklı aileler", "Büyük parseller", "Kalıcı ikamet"],
   },
 ];
 

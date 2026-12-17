@@ -43,8 +43,8 @@ export default function TeklifPage() {
         title="Keşif ve fiyat teklifi alın"
         desc="Bizi arayın ya da WhatsApp'tan fotoğraf gönderin; ekibimiz adresinize gelerek ücretsiz ölçüm yapsın ve net maliyet hesabı çıkarsın."
         crumbs={[{ label: "Teklif Al" }]}
-        image={images.model["140-m2-4-1-dubleks-villa"]}
-        imageAlt="Dubleks prefabrik villa"
+        image={images.model["90-m2-2-1-veranda"]}
+        imageAlt="Verandalı prefabrik ev"
       />
 
       <section className="bg-white py-16 sm:py-20">

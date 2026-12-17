@@ -37,8 +37,6 @@ export const images = {
     "75-m2-2-1-yayla-evi": "/gorseller/model-75.jpg",
     "90-m2-2-1-veranda": "/gorseller/model-90.jpg",
     "105-m2-3-1-aile-evi": "/gorseller/model-105.jpg",
-    "140-m2-4-1-dubleks-villa": "/gorseller/model-140.jpg",
-    "180-m2-5-1-dubleks": "/gorseller/model-180.jpg",
   },
 
   /** Hizmet sayfaları — 1200×825 (16:11) */

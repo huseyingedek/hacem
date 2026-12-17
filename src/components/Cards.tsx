@@ -54,10 +54,10 @@ export function ModelCard({ m, index = 0 }: { m: HouseModel; index?: number }) {
           className="object-cover transition-transform duration-500 group-hover:scale-105"
           priority={index < 2}
         />
-        <span className="absolute left-4 top-4 rounded-lg bg-navy-900/90 px-2.5 py-1 text-[11px] font-bold text-white backdrop-blur">
+        <span className="absolute left-4 top-4 rounded-lg bg-navy-900/90 px-2.5 py-1 text-[11.5px] font-bold text-white backdrop-blur">
           {m.typeLabel}
         </span>
-        <span className="absolute right-4 top-4 rounded-lg bg-brand-500 px-2.5 py-1 text-[11px] font-bold text-white shadow">
+        <span className="absolute right-4 top-4 rounded-lg bg-brand-500 px-2.5 py-1 text-[11.5px] font-bold text-white shadow">
           {m.badge}
         </span>
       </div>

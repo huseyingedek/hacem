@@ -7,23 +7,28 @@ import { models } from "@/lib/models";
 
 const filters = [
   { key: "all", label: "Tümü" },
-  { key: "tek-katli", label: "Tek Katlı" },
-  { key: "dubleks", label: "Dubleks" },
+  { key: "yayla", label: "Yayla & Bağ Evi" },
+  { key: "kalici", label: "Kalıcı Konut" },
 ] as const;
 
 export default function ModelsGrid() {
   const [f, setF] = useState<string>("all");
-  const list = f === "all" ? models : models.filter((m) => m.type === f);
+  const list =
+    f === "all"
+      ? models
+      : f === "yayla"
+        ? models.filter((m) => m.area <= 75)
+        : models.filter((m) => m.area > 75);
 
   return (
     <>
-      <div className="inline-flex rounded-xl bg-sand-100 p-1.5">
+      <div className="inline-flex max-w-full flex-wrap gap-1 rounded-xl bg-sand-100 p-1.5">
         {filters.map((x) => (
           <button
             key={x.key}
             type="button"
             onClick={() => setF(x.key)}
-            className={`rounded-lg px-5 py-2.5 text-[13.5px] font-bold transition ${
+            className={`rounded-lg px-4 py-2.5 text-[13px] font-bold whitespace-nowrap transition sm:px-5 sm:text-[13.5px] ${
               f === x.key ? "bg-navy-900 text-white shadow-sm" : "text-navy-600 hover:text-navy-900"
             }`}
           >
